@@ -1,0 +1,87 @@
+{
+  "model": "claude-sonnet-4-6",
+
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(bash scripts/*)",
+      "Bash(curl:*)",
+      "Bash(cat:*)",
+      "Bash(echo:*)",
+      "Bash(python3:*)",
+      "Read(content/**)",
+      "Read(state/**)",
+      "Read(.claude/**)",
+      "Write(content/drafts/**)",
+      "Write(content/published/**)",
+      "Write(state/**)"
+    ],
+    "deny": [
+      "Bash(rm -rf*)",
+      "Bash(sudo:*)",
+      "Bash(chmod 777*)",
+      "Write(.env)",
+      "Write(CLAUDE.md)"
+    ]
+  },
+
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash scripts/check_queue.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+
+    "PreToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 scripts/check_secrets.py \"$CLAUDE_TOOL_INPUT\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash scripts/log_file_write.sh \"$CLAUDE_TOOL_INPUT_PATH\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash scripts/session_summary.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+
+  "env": {
+    "AMAZON_ASSOCIATE_TAG": "${AMAZON_ASSOCIATE_TAG}",
+    "WP_SITE_URL": "${WP_SITE_URL}",
+    "GA4_PROPERTY_ID": "${GA4_PROPERTY_ID}"
+  }
+}

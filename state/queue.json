@@ -1,0 +1,71 @@
+{
+  "last_updated": "2026-05-05",
+  "research": [],
+  "content": [
+    {
+      "id": "b2c3d4e5-f6a7-8901-bc23-de45fg678901",
+      "keyword": "best cricket batting gloves under $50",
+      "content_type": "buying_guide",
+      "priority": "high",
+      "priority_score": 7,
+      "target_word_count": 1800,
+      "status": "pending",
+      "created": "2026-05-05"
+    },
+    {
+      "id": "c3d4e5f6-a7b8-9012-cd34-ef56gh789012",
+      "keyword": "best cricket helmet for juniors UK",
+      "content_type": "review",
+      "priority": "high",
+      "priority_score": 8,
+      "target_word_count": 2000,
+      "status": "pending",
+      "created": "2026-05-05"
+    },
+    {
+      "id": "e5f6a7b8-c9d0-1234-ef56-gh78ij901234",
+      "keyword": "best cricket kit bag for club players",
+      "content_type": "buying_guide",
+      "priority": "medium",
+      "priority_score": 7,
+      "target_word_count": 1800,
+      "status": "pending",
+      "created": "2026-05-05"
+    }
+  ],
+  "publish": [],
+  "social": [
+    {
+      "id": "d4e5f6a7-b8c9-0123-de45-fg67hi890123",
+      "keyword": "Gray-Nicolls vs Kookaburra cricket bat",
+      "content_type": "comparison",
+      "priority": "high",
+      "priority_score": 10,
+      "status": "published",
+      "created": "2026-05-05",
+      "published_date": "2026-05-05",
+      "wp_post_id": 16,
+      "slug": "gray-nicolls-vs-kookaburra-cricket-bat",
+      "url": "https://thecricketgearlab.com/gray-nicolls-vs-kookaburra-cricket-bat/",
+      "draft_file": "content/drafts/2026-05-05-gray-nicolls-vs-kookaburra-cricket-bat.md",
+      "social_file": "content/drafts/2026-05-05-gray-nicolls-vs-kookaburra-social.md"
+    },
+    {
+      "id": "a1b2c3d4-e5f6-7890-ab12-cd34ef567890",
+      "keyword": "best cricket bat for beginners Australia",
+      "content_type": "buying_guide",
+      "priority": "high",
+      "priority_score": 8,
+      "status": "published",
+      "created": "2026-05-05",
+      "published_date": "2026-05-05",
+      "wp_post_id": 17,
+      "slug": "best-cricket-bat-for-beginners-australia",
+      "url": "https://thecricketgearlab.com/best-cricket-bat-for-beginners-australia/",
+      "draft_file": "content/drafts/2026-05-05-best-cricket-bat-for-beginners-australia.md",
+      "social_file": "content/drafts/2026-05-05-best-cricket-bat-beginners-social.md"
+    }
+  ],
+  "analytics": [],
+  "completed": []
+}

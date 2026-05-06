@@ -1,0 +1,92 @@
+[
+  {
+    "agent": "research",
+    "run_date": "2026-05-05",
+    "items_added": 5,
+    "top_opportunity": "Gray-Nicolls vs Kookaburra cricket bat (priority_score: 10)",
+    "notes": "First research run. No prior published content. Focused on AU/UK regions. 5 keywords added to content queue."
+  },
+  {
+    "agent": "content",
+    "run_date": "2026-05-05",
+    "articles_written": 2,
+    "articles": [
+      {
+        "slug": "gray-nicolls-vs-kookaburra-cricket-bat",
+        "word_count": 2234,
+        "affiliate_links": 6,
+        "draft_file": "content/drafts/2026-05-05-gray-nicolls-vs-kookaburra-cricket-bat.md"
+      },
+      {
+        "slug": "best-cricket-bat-for-beginners-australia",
+        "word_count": 2645,
+        "affiliate_links": 5,
+        "draft_file": "content/drafts/2026-05-05-best-cricket-bat-for-beginners-australia.md"
+      }
+    ]
+  },
+  {
+    "agent": "publisher",
+    "run_date": "2026-05-05",
+    "articles_published": 2,
+    "compliance": "all checks passed",
+    "articles": [
+      {
+        "slug": "gray-nicolls-vs-kookaburra-cricket-bat",
+        "status": "published_simulated",
+        "wp_payload_file": "content/drafts/gray-nicolls-vs-kookaburra-cricket-bat-wp-payload.json",
+        "url": "https://yourcricketgear.com/gray-nicolls-vs-kookaburra-cricket-bat/",
+        "note": "WP credentials not configured \u2014 payload ready for POST to /wp-json/wp/v2/posts"
+      },
+      {
+        "slug": "best-cricket-bat-for-beginners-australia",
+        "status": "published_simulated",
+        "wp_payload_file": "content/drafts/best-cricket-bat-for-beginners-australia-wp-payload.json",
+        "url": "https://yourcricketgear.com/best-cricket-bat-for-beginners-australia/",
+        "note": "WP credentials not configured \u2014 payload ready for POST to /wp-json/wp/v2/posts"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-05-05T04:11:20Z",
+    "published_articles": 0,
+    "queue_items_remaining": 5,
+    "session": "completed"
+  },
+  {
+    "timestamp": "2026-05-05T04:22:45Z",
+    "published_articles": 0,
+    "queue_items_remaining": 5,
+    "session": "completed"
+  },
+  {
+    "timestamp": "2026-05-05T04:38:37Z",
+    "published_articles": 0,
+    "queue_items_remaining": 5,
+    "session": "completed"
+  },
+  {
+    "timestamp": "2026-05-05T04:39:15Z",
+    "published_articles": 0,
+    "queue_items_remaining": 5,
+    "session": "completed"
+  },
+  {
+    "timestamp": "2026-05-05T04:44:53Z",
+    "published_articles": 0,
+    "queue_items_remaining": 5,
+    "session": "completed"
+  },
+  {
+    "timestamp": "2026-05-05T05:02:31Z",
+    "published_articles": 0,
+    "queue_items_remaining": 5,
+    "session": "completed"
+  },
+  {
+    "timestamp": "2026-05-05T05:26:16Z",
+    "published_articles": 0,
+    "queue_items_remaining": 5,
+    "session": "completed"
+  }
+]
