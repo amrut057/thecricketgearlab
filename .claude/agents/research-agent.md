@@ -53,6 +53,14 @@ Construct affiliate links as:
 
 For Australian audience also check amazon.com.au with tag suffix `-22`
 
+**⚠️ ASIN VERIFICATION — MANDATORY**
+You MUST verify every ASIN before adding it to the queue:
+1. Search for the product by name on amazon.com.au and confirm a URL containing `/dp/[ASIN]` appears in real search results
+2. Cross-check: search for the ASIN alone (e.g. "B0CMQY5X3N") and confirm it resolves to the same product
+3. NEVER generate, guess, or invent an ASIN — fabricated ASINs produce broken links
+4. If you cannot confirm a real ASIN for a product, omit that product entirely
+5. Only use ASINs that appear in actual search result URLs from amazon.com or amazon.com.au
+
 ### Step 5 — Write to Queue
 Add approved items to `state/queue.json` in this format:
 
