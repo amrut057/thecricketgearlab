@@ -106,6 +106,14 @@ always check the current price on Amazon before purchasing.*
 - NEVER say "best price", "cheapest", or "lowest price" — prices change
 - NEVER use affiliate links in a way that obscures their commercial nature
 
+**⚠️ ASIN VERIFICATION — MANDATORY — NO EXCEPTIONS**
+Every ASIN used in an article MUST be verified before use:
+1. Search for the product by name on amazon.com.au and confirm the ASIN appears in a real `/dp/` URL
+2. Cross-check: search the bare ASIN (e.g. "B0CMQY5X3N amazon") and confirm it resolves to the correct product
+3. NEVER invent, guess, or fabricate an ASIN — hallucinated ASINs look real (B0XXXXXXXX format) but produce broken links
+4. If you cannot find a verified Amazon AU listing for a product, remove that product and replace it with one you CAN verify
+5. If the queue item includes ASINs, still verify them — do not assume previously researched ASINs are correct
+
 ### Step 4b — Honest Review Rules (Australian Consumer Law)
 
 Since these reviews are research-based rather than hands-on tested, you MUST:
